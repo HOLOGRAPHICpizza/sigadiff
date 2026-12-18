@@ -1,0 +1,265 @@
+Wire 4:
+
+Initialize EST3/3X Loop...,,2026_12_16,,13:07:43
+SIGA Tool,Version,2.1,Build,7536,,Connected to,SIGA-HDT,Interface FW:,1.34
+
+     Found 3 total devices: 1 detectors, 2 modules
+
+Ground Fault Detection...
+No Ground Fault detected at SIGA-HDT
+Detectors in Trouble: 0 | Modules in Trouble: 0 | Total Count: 0
+
+No device trouble detected
+
+Detector Count:, 1, Module Count:, 2, Total Count:, 3
+Collecting Device Information...
+
+Devices Found:
+--------------
+[S044] D00044 "3950454183" SIGA1 PS     v05.00     (Manufactured: 02/07/2007)
+[S151] D00148 "5093381647" SIGA1 CC1    v07.02     (Manufactured: 12/06/2006) Build 'A'
+[S162] D00159 "5286378614" SIGA1 CR     v07.02     (Manufactured: 01/04/2007) Build 'A'
+
+Operation complete!
+
+------------------------------------------
+
+1st Floor attempt 1:
+
+Initialize EST3/3X Loop...,,2026_12_16,,13:11:19
+SIGA Tool,Version,2.1,Build,7536,,Connected to,SIGA-HDT,Interface FW:,1.34
+
+,Errors: No Stop Bit|
+,Errors: No Stop Bit|
+     Found 57 total devices: 47 detectors, 10 modules
+
+Ground Fault Detection...
+No Ground Fault detected at SIGA-HDT
+Detectors in Trouble: 0 | Modules in Trouble: 0 | Total Count: 0
+
+No device trouble detected
+
+Detector Count:, 7, Module Count:, 7, Total Count:, 14
+Collecting Device Information...
+
+Devices Found:
+--------------
+[S036] D00036 "3950343586" SIGA1 PS     v05.00     (Manufactured: 02/05/2007)
+[S037] D00037 "3950342718" SIGA1 PS     v05.00     (Manufactured: 02/07/2007)
+[S045] D00045 "3950209523" SIGA1 PS     v05.00     (Manufactured: 02/07/2007)
+[S105] D00105 "3950232378" SIGA1 SD     v01.00     (Manufactured: 01/29/2007)
+[S106] D00106 "3950232385" SIGA1 SD     v01.00     (Manufactured: 01/29/2007)
+[S111] D00111 "3950232392" SIGI  SD     v01.00.00  (Manufactured: 01/29/2007)
+[S121] D00121 "3950342732" SIGA1 PS     v05.00     (Manufactured: 02/07/2007)
+[S129] D00126 "4891609045" SIGA1 278    v07.02     (Manufactured: 11/22/2006) Build 'A'
+[S131] D00128 "4891388018" SIGA1 278    v07.02     (Manufactured: 10/19/2006) Build 'A'
+[S133] D00130 "4891216939" SIGA1 278    v07.02     (Manufactured: 06/21/2006) Build 'A'
+[S134] D00131 "4891382894" SIGA1 278    v07.02     (Manufactured: 10/18/2006) Build 'A'
+[S153] D00150 "5215956005" SIGA  CR     v01.00.11  (Manufactured: 06/07/2019) Build 'B'
+[S154] D00151 "5286379604" SIGA1 CR     v07.02     (Manufactured: 01/04/2007) Build 'A'
+[S159] D00156 "5286379727" SIGA1 CR     v07.02     (Manufactured: 01/04/2007) Build 'A'
+
+Operation complete!
+Error, inconsistent devices responding:
+
+Responding 14 total devices: 7 detectors, 7 modules
+
+--------------------------------
+
+1st Floor attempt 2:
+
+Initialize EST3/3X Loop...,,2026_12_16,,13:21:10
+SIGA Tool,Version,2.1,Build,7536,,Connected to,SIGA-HDT,Interface FW:,1.34
+
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Stop Bit|Bad Parity 
+,Errors: No Stop Bit|Bad Parity 
+,Errors: No Stop Bit|Bad Parity 
+,Errors: No Stop Bit|Bad Parity 
+,Errors: No Stop Bit|Bad Parity 
+,Errors: No Stop Bit|Bad Parity 
+,Errors: No Stop Bit|Bad Parity 
+     Found 10 total devices: 2 detectors, 8 modules
+Error: Could not read short address from 10 devices!!!
+
+Ground Fault Detection...
+No Ground Fault detected at SIGA-HDT
+Detectors in Trouble: 0 | Modules in Trouble: 0 | Total Count: 0
+
+No device trouble detected
+
+Detector Count:, 4, Module Count:, 2, Total Count:, 6
+Collecting Device Information...
+
+Devices Found:
+--------------
+,Errors: Multiple Response|Bad Parity 
+,Errors: Multiple Response|
+,Errors: Multiple Response|
+,Errors: Multiple Response|
+,Errors: Multiple Response|Bad Parity 
+Error reading register 63 from [S001]
+,Errors: Multiple Response|Bad Parity 
+,Errors: Multiple Response|
+,Errors: Multiple Response|
+,Errors: Multiple Response|
+,Errors: Multiple Response|No Start Bit|Bad Parity 
+Error reading register 63 from [S002]
+,Errors: Multiple Response|Bad Parity 
+Error reading register 63 from [S002]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 0 from [S105]
+,Errors: No Start Bit|
+Error reading register 64 from [S105]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 63 from [S105]
+,Errors: No Start Bit|
+Error reading register 63 from [S105]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 0 from [S121]
+,Errors: No Start Bit|
+Error reading register 64 from [S121]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 63 from [S121]
+,Errors: No Start Bit|
+Error reading register 63 from [S121]
+,Errors: Multiple Response|
+,Errors: Multiple Response|
+,Errors: Multiple Response|Bad Parity 
+Error reading register 24 from [S133]
+,Errors: Multiple Response|No Start Bit|Bad Parity 
+Error reading register 63 from [S133]
+,Errors: Multiple Response|No Start Bit|Bad Parity 
+Error reading register 63 from [S133]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|Bad Parity 
+[S001] D00111 "3950232392" SIGA1 SD     v00.00     (Manufactured: 03/07/2007)
+[S002] D00106 "3950232385" SIGA1 SD     v00.00     (Manufactured: 03/13/2007)
+[S105] D00000 "0000000000" FX    Unknownv00.00.00  (Manufactured: ??/??/????) Build 'A'
+[S121] D00000 "0000000000" FX    Unknownv00.00.00  (Manufactured: ??/??/????) Build 'A'
+[S133] D00131 "4891430403" SIGA1 278    v07.02     (Manufactured: ??/??/????) Build 'A'
+[S153] D00000 "0000000000" FX    Unknownv00.00.00  (Manufactured: 06/07/2019) Build 'A'
+
+Operation complete!
+Error, inconsistent devices responding:
+
+Responding 6 total devices: 4 detectors, 2 modules
+
+-------------------------------
+
+2nd Floor:
+
+Initialize Loop...
+Database Created: 12/16/2026 01:49 PM
+Detector Count: 54 , Module Count: 10 , Total Count: 64
+Collecting Device Information...
+
+Devices Found:
+--------------
+[S046] D00046 "3950382493" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S047] D00047 "3950380901" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S048] D00048 "3950380741" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S049] D00049 "3950421376" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S050] D00050 "3950382912" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S051] D00051 "3950382349" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S052] D00052 "3950380932" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S053] D00053 "3950380819" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S054] D00054 "3950178850" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S055] D00055 "3950366813" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S056] D00056 "3950380963" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S057] D00057 "3950179802" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S058] D00058 "3950367476" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S059] D00059 "3950380918" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S060] D00060 "3950382097" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S061] D00061 "3950384022" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S062] D00062 "3950343678" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S063] D00063 "3950382875" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S064] D00064 "3950180013" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S065] D00065 "3950179307" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S066] D00066 "3950382974" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S067] D00067 "3950380772" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S068] D00068 "3950182185" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S069] D00069 "3950380895" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S070] D00070 "3950366608" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S071] D00071 "3950382455" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S072] D00072 "3950382431" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S073] D00073 "3950382448" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S074] D00074 "3950712979" SIGA1 v5.0    PS      (Manufactured: 02/27/2007)
+[S075] D00075 "3950030431" SIGA1 v5.0    PS      (Manufactured: 01/25/2007)
+[S076] D00076 "3950382387" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S077] D00077 "3950381953" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S078] D00078 "3950179161" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S079] D00079 "3950382004" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S080] D00080 "3950383216" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S081] D00081 "3950179468" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S082] D00082 "3950382707" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S083] D00083 "3950367483" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S084] D00084 "3950380840" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S085] D00085 "3950380956" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S086] D00086 "3950366776" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S087] D00087 "3950366769" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S088] D00088 "3950383162" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S089] D00089 "3950180129" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S090] D00090 "3950382929" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S091] D00091 "3950382394" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S092] D00092 "3950382950" SIGA1 v5.0    PS      (Manufactured: 02/06/2007)
+[S093] D00093 "3950179819" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S104] D00020 "3950232361" SIGA1 v1.0    SD      (Manufactured: 01/29/2007)
+[S107] D00107 "3950232309" SIGA1 v1.0    SD      (Manufactured: 01/29/2007)
+[S108] D00108 "3950230558" SIGA1 v1.0    SD      (Manufactured: 01/29/2007)
+[S109] D00109 "3950229415" SIGA1 v1.0    SD      (Manufactured: 01/29/2007)
+[S119] D00052 "3950178669" SIGA1 v5.0    PS      (Manufactured: 02/05/2007)
+[S122] D00053 "3807757665" SIGA1 v5.0    HRS     (Manufactured: 01/30/2007)
+[S136] D00133 "4891621238" SIGA1 v7.2    278     (Manufactured: 11/22/2006)
+[S137] D00134 "4891617361" SIGA1 v7.2    278     (Manufactured: 11/22/2006)
+[S138] D00135 "4891337153" SIGA1 v7.2    278     (Manufactured: 10/19/2006)
+[S139] D00136 "4891599902" SIGA1 v7.2    278     (Manufactured: 11/22/2006)
+[S146] D00131 "5286379574" SIGA1 v7.2    CR      (Manufactured: 01/04/2007)
+[S152] D00149 "5093377176" SIGA1 v7.2    CC1     (Manufactured: 12/06/2006)
+[S155] D00152 "5286379000" SIGA1 v7.2    CR      (Manufactured: 01/04/2007)
+[S156] D00153 "5286380365" SIGA1 v7.2    CR      (Manufactured: 01/04/2007)
+[S157] D00134 "4839549877" SIGA1 v7.2    CT1     (Manufactured: 02/01/2007)
+[S158] D00155 "5222708505" SIGA1 v1.0.11 CR      (Manufactured: 01/11/2022)
+
+Dirty Levels:
+--------------------
+ [SA] |  DA  |  Serial # | Type | Dirty % | Status
+
+End of Line Devices:
+--------------------
+
+Ground Faults:
+--------------------
+No Ground Fault Detected At HDT
+
+Analysis Complete!
+
+Single Device Information:
+ SA     Hours of Operation  Last Alarm      Last Alarm Bytes       Alarm Originator
+------  ------------------  -----------  -----------------------  -----------------
+
+
+ SA      Trouble Bytes
+------  ---------------
+
+
+EEPROM Data
+-----------
+
+

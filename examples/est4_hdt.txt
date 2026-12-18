@@ -1,0 +1,107 @@
+Initialize EST3/3X Loop...,,2026_06_18,,11:16:43
+SIGA Tool,Version,2.1,Build,7536,,Connected to,SIGA-HDT,Interface FW:,1.34
+
+,Errors: No Stop Bit|
+,Errors: No Start Bit|
+,Errors: No Stop Bit|
+,Errors: No Stop Bit|
+     Found 51 total devices: 12 detectors, 39 modules
+Error: Could not read short address from 1 devices!!!
+
+Ground Fault Detection...
+No Ground Fault detected at SIGA-HDT
+Detectors in Trouble: 4 | Modules in Trouble: 0 | Total Count: 4
+
+Trouble detected on device [S011]: No trouble
+,Errors: No Start Bit|
+Trouble detected on device [S031]: No trouble
+,Errors: No Start Bit|
+Trouble detected on device [S051]: No trouble
+,Errors: No Start Bit|
+Trouble detected on device [S094]: No trouble
+
+Detector Count:, 12, Module Count:, 41, Total Count:, 53
+Collecting Device Information...
+
+Devices Found:
+--------------
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 0 from [S080]
+,Errors: No Start Bit|
+Error reading register 64 from [S080]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 63 from [S080]
+,Errors: No Start Bit|
+Error reading register 63 from [S080]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 0 from [S204]
+,Errors: No Start Bit|
+Error reading register 64 from [S204]
+,Errors: No Start Bit|
+,Errors: No Start Bit|
+Error reading register 63 from [S204]
+,Errors: No Start Bit|
+Error reading register 63 from [S204]
+[S002] D00002 "3986050915" SIGA1 SD     v01.00     (Manufactured: 01/14/2010) HEAT UNIT 2 DUCT TREAS. OFFICE		-
+[S003] D00001 "3986776396" SIGA1 PS     v05.00     (Manufactured: 02/05/2010) CENTRAL SUPPLY ABOVE BPS 1		-
+[S004] D00004 "3949323506" SIGA1 PS     v05.00     (Manufactured: 01/03/2007) JANITOR CLOSET ABOVE BPS 4		-
+[S005] D00005 "3957006156" SIGA1 SD     v01.00     (Manufactured: 08/28/2007) RTU-5 PR DUCT				-
+[S006] D00006 "3993780867" SIGA1 SD     v01.00     (Manufactured: 07/07/2010) ERU-1 DUCT				-
+[S007] D00007 "3952103140" SIGA1 SD     v01.00     (Manufactured: 02/07/2014) RTU-4B AUTITORUM DUCT			-
+[S008] D00008 "3952103201" SIGA1 SD     v01.00     (Manufactured: 02/07/2014) RTU-4A AUTITORUM DUCT			-
+[S009] D00009 "3951985471" SIGA1 SD     v01.00     (Manufactured: 03/29/2007) RTU-1 IMC DUCT				-
+[S010] D00010 "3941815252" SIGA1 SD     v01.00     (Manufactured: 05/12/2006) RTU-2 GYM DUCT				-
+[S011] D00011 "3951985228" SIGA1 SD     v01.00     (Manufactured: 03/29/2007) RTU-3 GYM DUCT				-
+[S012] D00003 "3935086545" SIGA1 PS     v05.00     (Manufactured: 10/24/2005) GENERATOR ROOM ABOVE FACP			-
+[S080] D00000 "0000000000" FX    Unknownv00.00.00  (Manufactured: ??/??/????) Build 'A'					-
+[S129] D00131 "5094900021" SIGA1 CC1S   v01.01     (Manufactured: 10/04/2005) Build 'A' HORN STROBE TRIP CKT		-
+[S130] D00164 "5080467675" SIGA1 CC1S   v01.02.20  (Manufactured: 11/07/2014) Build 'A' HORN STROBE TRIP CKT		-
+[S131] D00162 "5279772955" SIGA2 CR     v08.00.00  (Manufactured: 02/01/2010) Build 'A' SHUNT CORR 126 ELECT CLOSET	-
+[S132] D00165 "5204808995" SIGA1 CR     v07.02.04  (Manufactured: 05/13/2015) Build 'A' No Message UNUSED		-
+[S133] D00126 "4891763983" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' E MAIN ENTRY			-
+[S134] D00127 "4891753304" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' W MAIN ENTRY			-
+[S135] D00128 "4894178203" SIGA1 278    v07.02     (Manufactured: 08/08/2006) Build 'A' SW AUTITORIUM PULL (STAGE LEFT)	-
+[S136] D00129 "4891744067" SIGA1 278    v07.02     (Manufactured: 11/30/2006) Build 'A' W STAIR TO LL TOP		-	M135
+[S137] D00130 "4891704320" SIGA1 278    v07.02     (Manufactured: 12/01/2006) Build 'A' SW EXIT GYM BOTTOM		-	M131
+[S138] D00132 "4891746269" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' VESTIBULE 100			-	M127
+[S139] D00133 "4891744203" SIGA1 278    v07.02.20  (Manufactured: 11/30/2006) Build 'A' WEST STAIR TO LL BOTTOM		-	M128
+[S140] D00134 "4891770356" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' BOYS LOCKER RM STAIR 		-	M132
+[S141] D00135 "4891753557" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' SW EXIT GYM TOP			-
+[S142] D00136 "4891456144" SIGA1 278    v07.02     (Manufactured: 11/09/2006) Build 'A' TREASURERES OFFICE		-
+[S143] D00137 "4891713537" SIGA1 278    v07.02     (Manufactured: 11/28/2006) Build 'A' NW EXIT				-
+[S144] D00138 "4891752925" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' BOE 2ND FL STAIR		-	M162
+[S145] D00139 "4891704085" SIGA1 278    v07.02     (Manufactured: 12/01/2006) Build 'A' NE EXIT				-
+[S146] D00140 "4891770110" SIGA1 278    v07.02     (Manufactured: 11/30/2006) Build 'A' GENERATOR RM PULL		-
+[S147] D00141 "4891743282" SIGA1 278    v07.02     (Manufactured: 11/30/2006) Build 'A' BOILER RM COURTYARD		-
+[S148] D00142 "4891620019" SIGA1 Unknownv07.02     (Manufactured: 11/22/2006) Build 'A' JANITORS CLOSET COURTYARD	-
+[S149] D00143 "4891763051" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' SE AUDITORIUM (STAGE RIGHT)	-
+[S150] D00144 "4891642479" SIGA1 278    v07.02     (Manufactured: 12/01/2006) Build 'A' STAGE E EXIT (BACKSTAGE RIGHT)	-
+[S151] D00145 "4891721808" SIGA1 278    v07.02     (Manufactured: 11/28/2006) Build 'A' E COURTYARD EXIT		-	M137
+[S152] D00146 "4891767721" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' NE GYM EXIT			-
+[S153] D00147 "4891770028" SIGA1 278    v07.02     (Manufactured: 11/30/2006) Build 'A' SE GYM LOWER LEVEL PULL		-
+[S154] D00148 "4891700100" SIGA1 278    v07.02.04  (Manufactured: 11/30/2006) Build 'A' SE EXIT GYM TOP STAIRS		-
+[S155] D00149 "4891767295" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' GIRLS LOCKER ROOM PULL		-
+[S156] D00150 "4891764997" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' NE AUDITORIUM PULL		-
+[S157] D00151 "4891742148" SIGA1 278    v07.02     (Manufactured: 11/30/2006) Build 'A' NW AUDITORIUM PULL		-
+[S158] D00152 "4898021765" SIGA1 278    v07.02     (Manufactured: 05/29/2013) Build 'A' KITCHEN TO COURTYARD		-
+[S159] D00153 "4891770202" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' SW EXIT TO COURTYARD PULL	-	M149
+[S160] D00154 "4891753175" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' IMC CONNECTOR STAIRWELL PULL	-	M150
+[S161] D00155 "4891754585" SIGA1 278    v07.02     (Manufactured: 11/29/2006) Build 'A' E EXIT PULL			-	M151
+[S162] D00156 "4891743077" SIGA1 278    v07.02     (Manufactured: 11/30/2006) Build 'A' SE EXIT PULL			-
+[S163] D00157 "4891696885" SIGA1 278    v07.02     (Manufactured: 11/28/2006) Build 'A' SW EXIT PULL			-	M152
+[S164] D00158 "4891215093" SIGA1 278    v07.02     (Manufactured: 06/21/2006) Build 'A' CLASSROOM 38 PULL		-	M154
+[S165] D00159 "4941650300" SIGA2 CT2    v08.00.00  (Manufactured: 07/12/2010) Build 'A' TAMPER BOILER ROOM		-
+[S166] D00160 "4941650317" SIGA2 CT2    v08.00.00  (Manufactured: 07/12/2010) Build 'A' WATERFLOW BOILER ROOM		-
+[S167] D00161 "4893911559" SIGA1 278    v07.02     (Manufactured: 11/04/2008) Build 'A' PULL S DBL DOOR FLR 1		-	M164
+[S168] D00163 "4834369654" SIGA2 CT1    v08.00.00  (Manufactured: 07/15/2010) Build 'A' PIT TAMPER			-
+[S204] D00000 "0000000000" FX    Unknownv00.00.00  (Manufactured: ??/??/????) Build 'A'					-
+
+Operation complete!
+Error, inconsistent devices responding:
+
+Responding 53 total devices: 12 detectors, 41 modules
